@@ -8,24 +8,21 @@ As to the program, it is organized in terms of the MVC (Model-View-Controller), 
 
 List of command options available:
 
-* **auth** - in order to user the application, the user must authenticate his/her Spotify account. The open authorization protocol OAuth2 is here used for that.
-
-* **featured** — obtain a list of links to all Spotify featured playlists;
-
-* **new** — obtain a list of links to new albums with artists and links on Spotify;
-
-* **categories** — obtain a list of all available categories on Spotify (just their names);
-
-* **playlists C_NAME**, where C_NAME — name of category. Obtain a list of all the playlists of this category and their links on Spotify;
-
-* **exit** - if the user wants to exit the application.
+| Command | Description |
+--------- | ------------ |
+| **auth** | In order to user the application, the user must authenticate his/her Spotify account. The open authorization protocol OAuth2 is here used for that. |
+| **featured** | Obtains a list of links to all Spotify featured playlists. |
+| **new** | Obtains a list of links to new albums with artists and links on Spotify. |
+| **categories** | Obtains a list of all available categories on Spotify (just their names). |
+| **playlists C_NAME**, where C_NAME — name of category. | Obtains a list of all the playlists of this category and their links on Spotify. |
+| **exit** | When the user wants to exit the application. |
 
 To navigate through each section's pages, the user can use the following commands:
 
-* **next** - to go to the next page;
-
-* **prev** - to go to the previous page;
-
-* **exit** - to exit the section and get back to the main menu.
+| Command | Description |
+--------- | ----------- |
+| **next** | Go to the next page. |
+| **prev** | Go to the previous page. |
+| **exit** | Exit the section and get back to the main menu. |
 
 So, I hope you enjoy the app but mostly the grooves...!!
