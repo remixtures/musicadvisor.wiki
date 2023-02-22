@@ -1,4 +1,4 @@
-# Music Advisor
+# Presenting Music Advisor for Java
 
 **Music Advisor** is a a personal music advisor that makes preference-based suggestions and even shares links to new releases and featured playlists. This is done by interacting via command-line with Spotify's API (Application Programming Interface).
 
